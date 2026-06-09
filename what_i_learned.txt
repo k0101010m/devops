@@ -1,3 +1,4 @@
+<<<<<<<Wat misael heeft geleerd >>>>>>>
 Wat ik heb geleerd over Git:
 - Hoe je een repository aanmaakt en kloont
 - Hoe branches werken en waarom je ze gebruikt
@@ -10,3 +11,16 @@ Wat ik nog wil leren:
 - Hoe je git bisect gebruikt om bugs te vinden
 - Hoe CI/CD samenwerkt met Git
 - Meer over git stash en cherry-pick
+=======
+<<<<<<< wat Rayan geleerd heeft >>>>>>>
+Wat heb ik geleerd?
+
+- Branches maken
+- Committen
+- Pushen naar GitHub
+- Mergen van branches
+
+Wat wil ik nog leren?
+
+- Rebase gebruiken - Geavanceerde merge-strategieën
+
