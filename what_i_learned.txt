@@ -1,0 +1,12 @@
+Wat ik heb geleerd over Git:
+- Hoe je een repository aanmaakt en kloont
+- Hoe branches werken en waarom je ze gebruikt
+- Hoe je commits maakt met duidelijke berichten
+- Hoe je wijzigingen pusht naar GitHub
+- Hoe je een pull request maakt en een branch merget
+
+Wat ik nog wil leren:
+- Hoe rebase werkt en wanneer je dat gebruikt versus merge
+- Hoe je git bisect gebruikt om bugs te vinden
+- Hoe CI/CD samenwerkt met Git
+- Meer over git stash en cherry-pick
