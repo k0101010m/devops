@@ -1,0 +1,10 @@
+Wat heb ik geleerd?
+
+- Branches maken
+- Committen
+- Pushen naar GitHub
+- Mergen van branches
+
+Wat wil ik nog leren?
+
+- Rebase gebruiken - Geavanceerde merge-strategieën
